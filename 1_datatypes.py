@@ -6,13 +6,13 @@
 #1.c  complex numbers ---- a + bj form -----jahan bhi 'j' aajae
 #2.string
 a= "harjyot"
-#print(a[0])
-#print(a[2:7])   ----- left to right positive indexing from 0 to n-1
-#print(a[-1]) or 
-# print(a[-4:]) 
+print(a[0])
+print(a[2:7])   #----- left to right positive indexing from 0 to n-1
+print(a[-1]) #or 
+print(a[-4:]) 
 #   ----- right to left negative indexing from -1 to -n
-#print(a[-4:])
-#print(a[2:7:2]) 
+print(a[-4:])
+print(a[2:7:2]) 
 #string slicing ------ [start:stop:step]
 
 
@@ -25,6 +25,6 @@ a= "harjyot"
 
 
 a,b = 56,90
-#print(a*b)
-# print(id(a))  ----- for location of a
-# print(id(b)) ----- for location of b
+print(a*b)
+print(id(a))  #----- for location of a
+print(id(b)) #----- for location of b

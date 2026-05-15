@@ -31,9 +31,9 @@ d = (p*(1+(r/100))**t)
 print(d)
 print(f"your compound interest is {d-p}")
 
-#a="12"
-#b=34.6
-#print(a+b)
+a="12"
+b=34.6
+print(a+b)
 
 p=float(input("apna principal bta -"))
 r=float(input("apna rate bta -"))
